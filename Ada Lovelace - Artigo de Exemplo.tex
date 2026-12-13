@@ -1,0 +1,172 @@
+\documentclass[conference]{IEEEtran}
+
+% Codificação, suporte ao idioma português, citações e recursos matemáticos.
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+
+% Gerenciamento de figuras, tabelas avançadas e cores.
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array}
+\usepackage{xcolor}
+\usepackage{float}
+
+% Ajuste sutil de espaçamento entre o texto e os elementos flutuantes.
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+
+% Suporte a hiperlinks e controle de barreiras de flutuação.
+\usepackage{url}
+\usepackage{placeins}
+\usepackage[hidelinks]{hyperref}
+
+% Padronização dos rótulos em português para o resumo e palavras-chave.
+\renewcommand{\abstractname}{Resumo}
+\renewcommand{\IEEEkeywordsname}{Palavras-chave}
+
+% Definição de comandos auxiliares para legendas padronizadas no formato ABNT.
+\newcommand{\tituloFiguraABNT}[2]{%
+  \refstepcounter{figure}\label{#1}%
+  \noindent\parbox{\columnwidth}{\centering\small Figura~\thefigure\ --- #2}\par}
+\newcommand{\tituloTabelaABNT}[2]{%
+  \refstepcounter{table}\label{#1}%
+  \noindent\parbox{\columnwidth}{\centering\small Tabela~\thetable\ --- #2}\par}
+
+\begin{document}
+
+% Título e metadados de autoria.
+\title{Ada Lovelace: algoritmos e pioneirismo na história da computação}
+\author{\IEEEauthorblockN{Andréia Brasil Alves Ferreira e estudantes de Engenharia de Computação}
+\IEEEauthorblockA{
+Instituto Federal de Educação, Ciência e Tecnologia de São Paulo\\
+Câmpus Birigui}}
+\maketitle
+
+% Resumo do artigo e palavras-chave correspondentes.
+\begin{abstract}
+Este artigo apresenta Ada Lovelace e outras mulheres cujas contribuições atravessam matemática, programação, criptanálise, engenharia, redes e exploração espacial. Contextualiza as notas de Ada sobre a Máquina Analítica, descreve uma recorrência associada aos números de Bernoulli e mostra como o trabalho de pioneiras ajudou a construir a história da computação.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Ada Lovelace, mulheres na computação, história da computação, algoritmos, matemática.
+\end{IEEEkeywords}
+
+% Seção 1: Introdução
+\section{Introdução}
+A história da computação reúne ideias, máquinas e trabalho coletivo, mas nem todas as pessoas receberam o mesmo espaço nos relatos mais conhecidos. Reconhecer as contribuições de mulheres amplia a compreensão de como a matemática, a programação, a engenharia e a ciência se desenvolveram. Este artigo apresenta Ada Lovelace como uma figura central da história dos algoritmos e situa sua trajetória ao lado de outras mulheres que atuaram em diferentes áreas da computação.
+
+O artigo está organizado da seguinte forma: a Seção~\ref{sec:ada} contextualiza as notas de Ada sobre a Máquina Analítica e a relação matemática apresentada na Nota G; a Seção~\ref{sec:mulheres} reúne contribuições de outras pioneiras em programação, criptanálise, redes, engenharia e exploração espacial; e a Seção~\ref{sec:final} traz as considerações finais.
+
+% Seção 2: Ada Lovelace e a Máquina Analítica
+\section{Ada Lovelace e a Máquina Analítica}\label{sec:ada}
+Ada Lovelace (1815--1852), matemática inglesa, traduziu um artigo de Luigi Federico Menabrea sobre a Máquina Analítica, projeto de Charles Babbage, e publicou em 1843 um conjunto de notas próprias. Na Nota G, descreveu um procedimento para obter números de Bernoulli. A máquina não chegou a ser construída em vida de Ada e permaneceu um projeto mecânico; por isso, ela não executou o algoritmo em um computador eletrônico. A publicação deve ser entendida como um trabalho intelectual conectado ao texto de Menabrea e à máquina concebida por Babbage \cite{menabrea1843,scienceMuseumAda}.
+
+\subsection{Uma linha do tempo}
+A sequência de acontecimentos situa a vida de Ada Lovelace e a publicação de suas notas no desenvolvimento da Máquina Analítica. Em 1833, Ada conheceu Charles Babbage; anos depois, traduziu o artigo de Menabrea e acrescentou notas próprias, publicadas em 1843. Ada faleceu em 1852. Como mostra a Figura~\ref{fig:linha-tempo}, esses marcos ajudam a acompanhar a formação de suas ideias e a elaboração da Nota G.
+
+% Figura flutuante gerenciada de forma natural pelo LaTeX.
+\begin{figure}[!htbp]
+\centering
+\tituloFiguraABNT{fig:linha-tempo}{Linha do tempo didática de Ada Lovelace e da publicação das notas sobre a Máquina Analítica.}
+\vspace{3pt}
+\includegraphics[width=0.95\columnwidth]{Figuras/linha-do-tempo.png}
+\par\vspace{5pt}
+\noindent\parbox{\columnwidth}{\centering\footnotesize Fonte: elaboração didática com base em Menabrea (1843) e Science Museum (2015).}\par
+\end{figure}
+\FloatBarrier
+
+\subsection{A ideia de uma máquina programável}
+A Máquina Analítica foi concebida para manipular números e símbolos segundo instruções organizadas. A Figura~\ref{fig:maquina} representa, de forma conceitual, as etapas de entrada, operações, memória e obtenção de resultados; o esquema não é uma planta da máquina projetada por Babbage, e sim um apoio para compreender a ideia de processamento programável. No projeto, a entrada de dados e o armazenamento de valores intermediários eram partes essenciais do funcionamento planejado. A instrução define uma operação, enquanto os dados são aquilo sobre o que ela atua; essa organização permite dividir um procedimento em etapas e usar o resultado de uma delas na seguinte, como em um algoritmo, entendido como uma sequência ordenada de instruções. A comparação com computadores atuais deve ser feita com cuidado: a Máquina Analítica era um projeto mecânico do século XIX, muito diferente dos computadores eletrônicos modernos \cite{menabrea1843,scienceMuseumAda}.
+
+% Figura flutuante com posicionamento otimizado pelo compilador.
+\begin{figure}[!htbp]
+\centering
+\tituloFiguraABNT{fig:maquina}{Esquema didático de dados e operações em uma máquina programável.}
+\vspace{1pt}
+\includegraphics[width=0.90\columnwidth]{Figuras/maquina-analitica.png}
+\par\vspace{6pt}
+\noindent\parbox{\columnwidth}{\centering\footnotesize Fonte: elaboração didática com base na descrição da Máquina Analítica por Menabrea (1843).}\par
+\end{figure}
+
+\subsection{Da sequência ao cálculo}
+A Equação~\ref{eq:bernoulli} apresenta uma forma moderna da recorrência associada ao procedimento da Nota G, usando a convenção $B_1=-\frac{1}{2}$. Essa escrita ajuda a acompanhar o cálculo, embora não reproduza literalmente a notação original \cite{menabrea1843,bim2019}.
+\begin{equation}
+B_0=1,\qquad \sum_{k=0}^{n}\binom{n+1}{k}B_k=0,\quad n\geq 1.
+\label{eq:bernoulli}
+\end{equation}
+Para $n=1$, obtém-se $B_0+2B_1=0$ e, como $B_0=1$, resulta $B_1=-\frac{1}{2}$. Para $n=2$, a relação fornece $B_0+3B_1+3B_2=0$, logo $B_2=\frac{1}{6}$. O exemplo mostra como um valor calculado pode ser conservado e usado na etapa seguinte.
+
+% Seção 3: Mulheres em diferentes áreas da computação
+\section{Mulheres em diferentes áreas da computação}\label{sec:mulheres}
+As mulheres atuaram em muitos pontos da história da computação, da matemática aplicada às redes de comunicação. Suas contribuições ajudam a compreender que a área se desenvolveu por meio de diferentes conhecimentos e do trabalho de equipes em universidades, laboratórios, serviços públicos e empresas.
+
+Joan Clarke participou dos esforços de criptanálise durante a Segunda Guerra Mundial. Grace Hopper contribuiu para o desenvolvimento de compiladores e de FLOW-MATIC, linguagem que influenciou ferramentas posteriores. Katherine Johnson realizou cálculos matemáticos para programas espaciais, enquanto Radia Perlman desenvolveu soluções importantes para a organização de redes de computadores. Essas trajetórias são distintas, mas mostram como a computação depende tanto de ideias matemáticas quanto de métodos de programação, comunicação e engenharia \cite{clarke,hopper,johnson,perlman}.
+
+% Lista com marcadores exemplificando as áreas de atuação das pioneiras.
+Entre as áreas em que essas mulheres atuaram, destacam-se:
+\begin{itemize}
+  \item \textbf{Algoritmos e matemática:} Ada Lovelace e Katherine Johnson;
+  \item \textbf{Linguagens e compiladores:} Kathleen Booth e Grace Hopper;
+  \item \textbf{Criptanálise:} Joan Clarke;
+  \item \textbf{Redes:} Radia Perlman e Marian Croak.
+\end{itemize}
+
+A Tabela~\ref{tab:mulheres} reúne exemplos de pioneiras, seus campos de atuação e algumas de suas contribuições, com fontes institucionais para consulta.
+
+% Tabela resumida alinhada ao layout padrão de duas colunas.
+\begin{table}[!htbp]
+\tituloTabelaABNT{tab:mulheres}{Mulheres e exemplos de contribuições para a computação e áreas relacionadas.}
+\vspace{2mm}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{2.1cm} X@{}}
+\toprule
+\textbf{Pesquisadora} & \textbf{Campo e contribuição resumida} \\
+\midrule
+Ada Lovelace & Matemática e algoritmos: a Nota G descreve um procedimento para calcular números de Bernoulli \cite{scienceMuseumAda,menabrea1843}. \\
+Kathleen Booth & Programação: desenvolveu linguagens de montagem para ARC-2, SEC e APEC \cite{kathleen}. \\
+Joan Clarke & Criptanálise: trabalhou na Hut 8 com mensagens Enigma \cite{clarke}. \\
+Grace Hopper & Compiladores: desenvolveu um dos primeiros compiladores e FLOW-MATIC, precursora de COBOL \cite{hopper}. \\
+Dorothy Vaughan & Programação: liderou a unidade West Area Computing e especializou-se em FORTRAN na NASA \cite{vaughan}. \\
+Katherine Johnson & Matemática aplicada: cálculos seus apoiaram programas e voos espaciais da NACA/NASA \cite{johnson}. \\
+Gladys West & Matemática: seus modelos geodésicos contribuíram para cálculos do GPS \cite{west}. \\
+Mary Jackson & Engenharia: tornou-se a primeira engenheira negra da NASA, em 1958 \cite{jackson}. \\
+Radia Perlman & Redes: criou o algoritmo Spanning Tree, usado em redes Ethernet \cite{perlman}. \\
+Marian Croak & Redes: contribuiu para tecnologias de voz sobre IP (VoIP) \cite{croak}. \\
+Katie Bouman & Visão computacional: contribuiu para o algoritmo CHIRP de reconstrução de imagens astronômicas \cite{bouman}. \\
+\bottomrule
+\end{tabularx}
+\vspace{1mm}
+\par\noindent\parbox{\columnwidth}{\centering\footnotesize Fonte: elaboração didática com base nas referências citadas.}\normalsize
+\end{table}
+\FloatBarrier
+
+Reconhecer realizações individuais exige considerar também as equipes e as instituições em que o trabalho ocorreu. Ada elaborou suas notas em diálogo com o artigo de Menabrea e o projeto de Babbage; Joan Clarke atuou em uma organização de criptanálise; as matemáticas da NACA/NASA trabalharam em unidades e equipes que enfrentaram segregação racial e de gênero; e Grace Hopper foi decisiva para o desenvolvimento de compiladores e FLOW-MATIC, mas não criou sozinha o COBOL \cite{bim2019,menezes2025,vaughan,hopper}.
+\FloatBarrier
+
+% Seção 4: Considerações Finais
+\section{Considerações finais}\label{sec:final}
+Ada Lovelace ocupa lugar importante na história da computação por suas notas sobre a Máquina Analítica e por sua reflexão sobre procedimentos que poderiam ser executados por uma máquina. A trajetória de outras mulheres evidencia a amplitude da área, das linguagens e redes à matemática aplicada, engenharia e exploração espacial. Reconhecer esse trabalho individual e coletivo oferece uma visão mais completa da história da computação.
+
+% Referências Bibliográficas
+\begin{thebibliography}{99}
+\bibitem{menabrea1843} L. F. Menabrea, ``Sketch of the Analytical Engine invented by Charles Babbage,'' \textit{Scientific Memoirs}, vol. 3, pp. 666--731, 1843. Traduzido por Ada Augusta Lovelace, com notas.
+\bibitem{scienceMuseumAda} Science Museum, ``Ada Lovelace: visionary of the computer age,'' 2015. [Online]. Disponível em: \url{https://blog.sciencemuseum.org.uk/ada-lovelace-visionary-of-the-computer-age/}
+\bibitem{bim2019} S. A. Bim et al., ``A vida de Ada Lovelace em um circuito de atividades desplugadas,'' in \textit{Anais do XIII Women in Information Technology}, 2019. [Online]. Disponível em: \url{https://sol.sbc.org.br/index.php/wit/article/download/6735/6631}
+\bibitem{clarke} GCHQ, ``Joan Clarke,'' 2019. [Online]. Disponível em: \url{https://www.gchq.gov.uk/information/joan-clarke}
+\bibitem{hopper} Computer History Museum, ``Grace Murray Hopper.'' [Online]. Disponível em: \url{https://computerhistory.org/profile/grace-murray-hopper/}
+\bibitem{johnson} NASA, ``Katherine G. Johnson,'' 2016. [Online]. Disponível em: \url{https://www.nasa.gov/people-of-nasa/katherine-g-johnson/}
+\bibitem{perlman} Internet Hall of Fame, ``Radia Perlman.'' [Online]. Disponível em: \url{https://www.internethalloffame.org/inductee/radia-perlman/}
+\bibitem{kathleen} Liverpool John Moores University, ``Kathleen Booth.'' [Online]. Disponível em: \url{https://www.ljmu.ac.uk/about-us/edi/edipedia/a-to-z-list/kathleen-booth/kathleen-booth}. Acesso em: 21 out. 2026.
+\bibitem{vaughan} NASA, ``Dorothy Vaughan,'' 2016. [Online]. Disponível em: \url{https://www.nasa.gov/people/dorothy-vaughan/}
+\bibitem{west} U.S. Department of Defense, ``Navy Scientist Helped Develop GPS,'' 2024. [Online]. Disponível em: \url{https://www.defense.gov/News/Feature-Stories/Story/Article/3700859/}
+\bibitem{jackson} NASA, ``Mary W. Jackson,'' 2017. [Online]. Disponível em: \url{https://www.nasa.gov/history/mary-w-jackson/}
+\bibitem{croak} National Inventors Hall of Fame, ``2022 NIHF Inductee Marian Croak: The Problem-Solving Engineer,'' 2022. [Online]. Disponível em: \url{https://www.invent.org/blog/inventors/marian-croak-voip}
+\bibitem{bouman} L. Hardesty, ``A method to image black holes,'' MIT News, 2016. [Online]. Disponível em: \url{https://news.mit.edu/2016/method-image-black-holes-0606}
+\bibitem{menezes2025} S. K. de O. Menezes e V. de M. R. Souza, ``Mulheres Históricas e a Informática: Ada Lovelace -- Inspirando Gerações,'' in \textit{Anais do Women in Information Technology}, pp. 387--397, 2025.
+\end{thebibliography}
+
+\end{document}

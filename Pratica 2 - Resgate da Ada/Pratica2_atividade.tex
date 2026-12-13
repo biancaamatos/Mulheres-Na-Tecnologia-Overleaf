@@ -1,0 +1,127 @@
+% PRÁTICA 2 — RESGATE O TEXTO DA ADA
+% Formato IEEE
+% Deixe este arquivo e a ficha da atividade lado a lado.
+% Onde estiver XXX, troque pelo texto da ficha.
+% Onde houver uma DICA, escreva o comando que ela pede (procure na colinha).
+% Tudo o que começa com % é comentário e não aparece no PDF.
+
+\documentclass[conference]{IEEEtran}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{float}
+\graphicspath{{Figura/}} % a imagem está na pasta Figura
+
+\title{Ada Lovelace e a Máquina Analítica}
+
+\author{
+    \IEEEauthorblockN{Minicurso de LaTeX e Overleaf}
+    \IEEEauthorblockA{IFSP --- Câmpus Birigui}
+}
+
+\begin{document}
+
+\maketitle
+
+% PARTE A — ORGANIZE O TEXTO
+
+\section{Quem foi Ada Lovelace}
+
+\textbf{Ada Lovelace} (1815--1852) foi uma matemática inglesa.
+Ela traduziu um artigo de Luigi Federico Menabrea sobre a
+Máquina Analítica, projeto de Charles Babbage. Em 1843,
+publicou notas próprias. Na Nota G, descreveu um procedimento
+para calcular números de Bernoulli.
+
+A máquina não chegou a ser construída em vida de Ada.
+Por isso, ela não executou o algoritmo em um computador.
+
+% DICA: na colinha, procure "subseção". Transforme a linha abaixo em subseção.
+Principais marcos da vida de Ada
+
+% DICA: na colinha, procure "listas". O começo, o fim e o primeiro item já estão prontos. Faça igual nas outras linhas: cada linha vira um \item (4 no total).
+\begin{enumerate}
+    \item 1815: nascimento de Ada, em Londres;
+    1833: Ada conhece Charles Babbage;
+    1843: publicação das notas com a Nota G;
+    1852: morte de Ada.
+\end{enumerate}
+
+\section{Outras mulheres da computação}
+
+\textbf{Grace Hopper} contribuiu para compiladores e para a linguagem
+FLOW-MATIC. \textbf{Katherine Johnson} realizou cálculos matemáticos
+para programas espaciais. \textbf{Radia Perlman} criou o algoritmo
+Spanning Tree, usado em redes.
+
+% DICA: na colinha, procure "subseção". Transforme a linha abaixo em subseção.
+Áreas de atuação
+
+% DICA: lista com marcadores. Faça igual ao primeiro item (3 itens no total).
+\begin{itemize}
+    \item Matemática e algoritmos: Ada Lovelace e Katherine Johnson;
+    Linguagens e compiladores: Grace Hopper;
+    Redes: Radia Perlman.
+\end{itemize}
+
+Cada uma dessas mulheres trabalhou em equipes e instituições.
+
+
+% PARTE B — TROQUE OS XXX
+
+\section{Resultados}
+
+A Tabela~\ref{tab:mulheres} reúne três pioneiras da computação,
+suas áreas e suas contribuições.
+
+\begin{table}[htbp]
+    % DICA: troque XXX pela legenda da ficha (na colinha, procure "tabela").
+    \caption{XXX}
+    \label{tab:mulheres}
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+
+    \begin{tabular}{|l|l|l|}
+        \hline
+        \textbf{Nome} & \textbf{Área} & \textbf{Contribuição} \\
+        \hline
+        % DICA: troque cada linha inteira pela linha da ficha.
+        XXX & XXX & XXX \\
+        XXX & XXX & XXX \\
+        XXX & XXX & XXX \\
+        \hline
+    \end{tabular}
+\end{table}
+
+A Figura~\ref{fig:exemplo} mostra o modelo de teste da
+Máquina Analítica, de Charles Babbage.
+
+Por fim, a Equação~\eqref{eq:bernoulli} mostra a relação
+de Bernoulli para $n=3$, o mesmo tipo de cálculo da Nota G
+de Ada Lovelace.
+
+\begin{equation}
+    % DICA: troque XXX pela equação da ficha (na colinha, procure "equação").
+    XXX
+    \label{eq:bernoulli}
+\end{equation}
+
+% A figura fica no fim, depois do último texto.
+\begin{figure}[H]
+    \centering
+    % DICA: troque XXX pela legenda da ficha (na colinha, procure "imagem").
+    \caption{XXX}
+    \label{fig:exemplo}
+
+    % DICA: troque XXX pelo nome da imagem (sem .jpg).
+    \includegraphics[width=0.6\columnwidth]{XXX}
+
+    \par\smallskip
+    {\footnotesize Fonte: Wikimedia Commons.}
+\end{figure}
+
+\end{document}

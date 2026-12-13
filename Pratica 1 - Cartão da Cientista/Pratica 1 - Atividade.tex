@@ -1,0 +1,61 @@
+% PRÁTICA 1 — CARTÃO DA CIENTISTA  (formato IEEE)
+% Aqui você escreve os COMANDOS. Leia a DICA (linha com %), procure o comando na colinha e escreva na linha de baixo.
+% Tudo o que começa com % não aparece no PDF.
+% COMO USAR: deixe este arquivo (código) e a ficha da atividade lado a lado.
+% Siga os PASSOS na ordem e recompile (Ctrl + Enter) a cada passo.
+% Onde estiver escrito MAIÚSCULAS ou XXX, troque pelo texto da ficha.
+\documentclass[conference]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{graphicx} % necessário só para o desafio da imagem
+\graphicspath{{Figura/}} % a imagem está na pasta Figura
+\renewcommand{\IEEEkeywordsname}{Palavras-chave} % já está pronto: não mexa
+
+% PASSO 2: troque as palavras em MAIÚSCULAS pelo nome da cientista e pelo seu nome.
+\title{Cartão da Cientista: NOME DA CIENTISTA}
+\author{\IEEEauthorblockN{SEU NOME}
+\IEEEauthorblockA{Minicurso de LaTeX e Overleaf}}
+
+\begin{document}
+\maketitle
+
+% RESUMO
+% PASSO 3. DICA: a linha de baixo é o RESUMO do cartão.
+
+% Troque pelo texto do resumo (junte as 2 contribuições do cartão em 1 ou 2 frases) e coloque o texto dentro do ambiente de resumo (procure "resumo" na colinha: o ambiente se chama abstract).
+
+RESUMO
+
+% PALAVRAS-CHAVE
+% PASSO 4. DICA: a linha de baixo traz as PALAVRAS-CHAVE do cartão.
+% Troque pelas 3 palavras-chave, separadas por vírgula, e coloque-as num ambiente igual ao do resumo, mas com o nome IEEEkeywords.
+
+% Esse nome não está na colinha, então aqui vai o formato pronto (copie o jeito, troque as palavras e tire o % das linhas):
+%   \begin{IEEEkeywords}
+%   palavra 1, palavra 2, palavra 3
+%   \end{IEEEkeywords}
+PALAVRA 1, PALAVRA 2, PALAVRA 3
+
+% SEÇÃO 1
+% PASSO 5. DICA: a linha de baixo é o título da SEÇÃO 1.
+% Transforme-a em um título de seção numerado (procure "seção" na colinha).
+Quem foi
+
+% DICA: troque as palavras em MAIÚSCULAS pelos dados do cartão e coloque o NOME em negrito (procure "negrito" na colinha).
+NOME (ANOS) foi uma ÁREA.
+
+% SEÇÃO 2
+% PASSO 6. DICA: a linha de baixo é o título da SEÇÃO 2 (título de seção numerado).
+Por que ela me inspira
+
+% DICA: termine a frase com as suas palavras (ou cole uma frase da ficha).
+Ela me inspira porque ...
+
+% COMENTÁRIO
+% PASSO 7. DICA: na linha de baixo, escreva um comentário com o seu nome (procure "comentário" na colinha). Ele não vai aparecer no PDF.
+
+% DESAFIO (opcional)
+% Crie uma subseção "Curiosidade" e coloque a imagem maquina-analitica-ada numa figura com legenda (procure "subseção" e "imagem" na colinha).
+
+\end{document}
