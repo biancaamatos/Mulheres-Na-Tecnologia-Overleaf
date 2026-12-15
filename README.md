@@ -1,9 +1,9 @@
 
 # Mulheres na Tecnologia - LaTeX & Overleaf
 
-![Overleaf](https://img.shields.io/badge/Overleaf-47A141?logo=overleaf&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white)
-![IEEE](https://img.shields.io/badge/Modelo-IEEE-00629B)
+[![Overleaf](https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white)](https://www.overleaf.com/)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+![Modelo IEEE](https://img.shields.io/badge/Modelo-IEEE-00629B?style=for-the-badge)
 
 ## Sobre o projeto
 
